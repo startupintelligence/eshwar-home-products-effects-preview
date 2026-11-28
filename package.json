@@ -9,7 +9,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@react-spring/three": "^9.7.5",
     "@react-three/fiber": "^9.1.2",
     "@shadergradient/react": "^2.0.0",
     "camera-controls": "^2.10.1",
